@@ -37,19 +37,19 @@
       ]
     },
     {
-      "catalog": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
-      "issuer": "CFPB",
+      "catalog": "https://archive.fdic.gov/cbrowse?parentId=fdic%3A6547&start=0",
+      "issuer": "FDIC",
       "urls": [
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_income_benefits_tool_2018-11_ADA.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_debt_log_tool_2018-11_ADA.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_debt_income_calc_tool_2018-11_ADA.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_auto_loans_tool_2018-11_ADA.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_request-credit-report_tool_2018-11.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_review-credit-report_tool.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_getting-good-credit_tool_2018-11.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_protecting_your_identity_handout_2018-11.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_how_to_handle_identity_theft_handout.pdf",
-        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_spotting_red_flags_handout_2018-11.pdf"
+        "https://archive.fdic.gov/view/fdic/6623/fdic_6623_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6630/fdic_6630_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6613/fdic_6613_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6584/fdic_6584_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6617/fdic_6617_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6638/fdic_6638_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6596/fdic_6596_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6579/fdic_6579_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6602/fdic_6602_DS1.pdf",
+        "https://archive.fdic.gov/view/fdic/6574/fdic_6574_DS1.pdf"
       ]
     },
     {
