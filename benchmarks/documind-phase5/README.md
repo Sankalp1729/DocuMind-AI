@@ -25,11 +25,10 @@ Phase 5 expands the same 10 authored text-native manuals to 100 questions. It fr
 | Complete top-three evidence, 15 multi-page | 12/15 | 14/15 |
 | Correct refusals, 15 unanswerable | 14/15 | 14/15 |
 | Refusals, 85 answerable | 13/85 | 14/85 |
-| Llama-supported answers, 100 per arm | 54/100 | 54/100 |
 
-Dense had greater top-three coverage. The paired 95% interval for BGE minus dense Hit@3 was -5.82 to +0.00 percentage points. BGE had higher observed MRR and multi-page completeness. Those paired intervals include zero. The Llama labels assess support from cited passages and can count partial answers as faithful.
+Reranking had mixed results. The observed all-question Hit@3 difference was two questions, with no detectable difference at the 95% level (BGE minus dense, −5.82 to 0.00 percentage points). BGE had higher observed Hit@1, MRR and multi-page completeness on the combined set. Those paired intervals include zero. On the 55 new answerable questions, BGE's MRR gain was +0.0485 (95% interval +0.0111 to +0.0953). Dense is the default because it skips a second model.
 
-Llama labeled every exact Gemma refusal as unsupported, contrary to the judge rubric. Refusal accuracy is calculated directly from Gemma's output. Human agreement is pending the 30 independent ratings.
+The raw Llama score table is a judge diagnostic. Llama mislabeled every exact refusal and accepted both answers to a question they did not address. Refusal accuracy is calculated directly from Gemma's output. The independent 30-rating audit is pending.
 
 Use the [frozen protocol](phase5/PROTOCOL.md), [new questions and absence annotations](phase5/questions-v2.json), [judge prompt](phase5/judge-prompt.txt), and [measured report with confidence intervals and provenance](artifacts/phase5-summary-2026-12-11.json). The staged runner uses locally cached, digest-checked MiniLM, BGE, Gemma 2 and Llama 3.2 weights. It preserves every answer and judgment with receipts under a new run directory.
 

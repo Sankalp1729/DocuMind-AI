@@ -19,7 +19,9 @@
         "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19032.pdf",
         "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19034.pdf",
         "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19035.pdf",
-        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19036.pdf"
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19036.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19037.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19038.pdf"
       ]
     },
     {
@@ -57,9 +59,7 @@
         "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
         "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
         "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
-        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
-        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8367.pdf",
-        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8332.pdf"
+        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf"
       ]
     }
   ]
