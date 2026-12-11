@@ -14,6 +14,35 @@ The benchmark contains 30 labelled questions across 10 authored, two-page PDF ma
 
 Dense retrieval had the strongest ranking on this corpus. BGE support uses the [Xenova conversion of BAAI's BGE reranker](https://huggingface.co/Xenova/bge-reranker-base) with ONNX Runtime on CPU. The benchmark measures retrieval on authored manuals. Answer generation quality requires a separate evaluation.
 
+## Expanded retrieval and answer evaluation
+
+Phase 5 expands the same 10 authored text-native manuals to 100 questions. It freezes the original 30 and adds 15 paraphrases, 25 new single-evidence questions, 15 multi-page questions and 15 unanswerable questions. The original dense and BGE ranks reproduced exactly.
+
+| Measured on the expanded suite | Dense | BGE |
+| --- | ---: | ---: |
+| Hit@3, 85 answerable | 84/85 | 82/85 |
+| MRR@8, 85 answerable | 0.9304 | 0.9484 |
+| Complete top-three evidence, 15 multi-page | 12/15 | 14/15 |
+| Correct refusals, 15 unanswerable | 14/15 | 14/15 |
+| Refusals, 85 answerable | 13/85 | 14/85 |
+| Llama-supported answers, 100 per arm | 54/100 | 54/100 |
+
+Dense had greater top-three coverage. The paired 95% interval for BGE minus dense Hit@3 was -5.82 to +0.00 percentage points. BGE had higher observed MRR and multi-page completeness. Those paired intervals include zero. The Llama labels assess support from cited passages and can count partial answers as faithful.
+
+Llama labeled every exact Gemma refusal as unsupported, contrary to the judge rubric. Refusal accuracy is calculated directly from Gemma's output. Human agreement is pending the 30 independent ratings.
+
+Use the [frozen protocol](phase5/PROTOCOL.md), [new questions and absence annotations](phase5/questions-v2.json), [judge prompt](phase5/judge-prompt.txt), and [measured report with confidence intervals and provenance](artifacts/phase5-summary-2026-12-11.json). The staged runner uses locally cached, digest-checked MiniLM, BGE, Gemma 2 and Llama 3.2 weights. It preserves every answer and judgment with receipts under a new run directory.
+
+```powershell
+$run = 'artifacts/phase5-run-new'
+foreach ($stage in @('retrieve', 'generate', 'review', 'judge', 'report')) {
+    python -B -m phase5.run $stage --run-dir $run
+    if ($LASTEXITCODE -ne 0) { break }
+}
+```
+
+The benchmark covers these authored text-native documents and the recorded models. The application's full API, UI, OCR and live deployment are outside this evaluation.
+
 ## Run
 
 ```powershell
@@ -31,3 +60,7 @@ For the full API or UI, use the [upstream setup instructions](source/README.md).
 - [MiniLM reranker baseline metrics](artifacts/minilm_metrics.json)
 - [Benchmark questions and expected evidence](benchmark_corpus.json)
 - [Public source repository](https://github.com/Sankalp1729/DocuMind-AI)
+
+## AI assistance
+
+AI tools assisted with the expansion, implementation and benchmark runs. The blind ratings are an independent manual task.

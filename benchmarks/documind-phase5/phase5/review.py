@@ -116,7 +116,11 @@ def report(run, provenance):
               "artifacts": {"run_directory": run.resolve().relative_to(ROOT).as_posix(),
                             "retrieval_sha256": digest(run / "retrieval.json")}}
     write_json(run / "evaluation.json", result)
-    write_json(ROOT / "artifacts" / f"phase5-summary-{date}.json", result)
+    try:
+        write_json(ROOT / "artifacts" / f"phase5-summary-{date}.json", result)
+    except FileExistsError:
+        # Keep the day's first summary intact. Every run has its own evaluation.json.
+        pass
     print(f"Evaluation and blind review saved in {name}.", flush=True)
 
 
