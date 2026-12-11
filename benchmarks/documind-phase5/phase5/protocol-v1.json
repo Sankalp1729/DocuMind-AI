@@ -1,0 +1,17 @@
+{
+  "version": "documind-v2-phase5",
+  "legacy_corpus_sha256": "07d7c8f67efee76c0c66ded4011080e4a1e66b1a027baf6bd8a736318577d2b7",
+  "legacy_results_sha256": "823e318dc8d81b205bc4457398c2c0a8520dd5428c08ca0cf0e091ba34d478bf",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "bge_model_sha256": "2059d8ef0b6e935b4845e11b38c9af9e9e2e7b91f69fc99efe03254e0a7da8d3",
+  "retrieval_candidates": 8,
+  "reported_cutoffs": [1, 3, 5],
+  "answer_context_chunks": 3,
+  "bootstrap": {"seed": 271828, "draws": 2000, "confidence_level": 0.95},
+  "ollama_options": {"temperature": 0, "num_thread": 4, "num_ctx": 2048},
+  "generator": {"name": "gemma2:2b", "digest": "8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7", "seed": 17, "max_tokens": 112},
+  "judge": {"name": "llama3.2:latest", "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72", "seed": 29, "max_tokens": 96},
+  "manual_review": {"questions": 30, "seed": 593005, "variant_seed": 593006, "arms_balanced": true},
+  "refusal_text": "Insufficient evidence in the supplied documents."
+}
