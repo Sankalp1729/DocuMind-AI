@@ -1,0 +1,22 @@
+{
+  "documents": 10,
+  "pages": 20,
+  "chunks": 20,
+  "questions": 30,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "dense_candidates": 8,
+  "dataset": "Authored multipage PDF support-manual benchmark v1",
+  "dense": {
+    "hits_at_1": 25,
+    "hits_at_3": 29,
+    "hits_at_5": 30,
+    "mrr_at_8": 0.9083333333333333
+  },
+  "reranked": {
+    "hits_at_1": 25,
+    "hits_at_3": 29,
+    "hits_at_5": 30,
+    "mrr_at_8": 0.9027777777777779
+  }
+}

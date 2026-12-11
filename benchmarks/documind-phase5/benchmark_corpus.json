@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "credit-underwriting",
+    "title": "Underwriting review manual",
+    "pages": [
+      "Consumer loan decisions use the recorded application fields. Applicants with irregular income must supply six consecutive months of bank statements. The analyst records annual gross income before deductions and uses total scheduled monthly obligations in the debt-to-income calculation. Verification status records whether supporting evidence was received.",
+      "The lending committee sets an expected loss budget of six percent of approved principal. Loss given default is fixed at 50 percent in this backtest. Approval volume is counted by requested principal. The population stability index compares development score bands with a later origination cohort."
+    ],
+    "questions": [
+      [1, "What evidence period is required for an applicant who earns inconsistently?", "six consecutive months of bank statements"],
+      [2, "How much of approved principal can the expected credit losses consume?", "six percent of approved principal"],
+      [2, "Which reference bands are reused for the loan population drift calculation?", "development score bands"]
+    ]
+  },
+  {
+    "slug": "card-operations",
+    "title": "Card fraud operations playbook",
+    "pages": [
+      "The card team asks analysts to review high-risk card authorizations before capture. The review queue closes each case with an investigator disposition code. Automated reviewers record the score, model version and decision timestamp. A manual review entry expires after 48 hours.",
+      "Validation sets the alert cutoff using 100 cost units per missed fraud and five per false alarm. The latest chronological block is reserved for final reporting. The team uses the exact McNemar test to compare the errors of two thresholds applied to the same transactions."
+    ],
+    "questions": [
+      [1, "When does a card alert expire if it is still in the human review queue?", "expires after 48 hours"],
+      [2, "What penalty applies to one legitimate purchase that triggers an alert?", "five per false alarm"],
+      [2, "Which test compares the mistakes of two fraud decision rules on identical examples?", "exact McNemar test"]
+    ]
+  },
+  {
+    "slug": "warehouse-replenishment",
+    "title": "Warehouse replenishment operating guide",
+    "pages": [
+      "The buyer reviews inventory each Monday. A confirmed replenishment order arrives seven calendar days later. Inventory position is units on hand plus units on order. The reorder point covers expected lead time demand and safety stock. The simulation assumes lost sales when on-hand supply is exhausted.",
+      "Service level is tracked as the fraction of requested units shipped immediately. The warehouse also records average end-of-day on-hand units. The safety stock buffer uses recent lead-time residuals. The protection horizon is fourteen days, covering both supplier lead time and the review interval."
+    ],
+    "questions": [
+      [1, "What exception occurs in the simulation when there are no units available to ship?", "lost sales"],
+      [1, "How is inventory position defined for an open order?", "units on hand plus units on order"],
+      [2, "Why does the buyer use a two-week coverage window?", "both supplier lead time and the review interval"]
+    ]
+  },
+  {
+    "slug": "demand-evaluation",
+    "title": "Retail demand validation protocol",
+    "pages": [
+      "Train a pooled SKU model only on dates available before each evaluation origin. Select tracked SKUs by purchase volume in the first development window. Cancellations and returns are excluded. Aggregate positive sales into daily units in the online sales channel.",
+      "The seasonal naive reference repeats observed units from the last occurrence of each weekday. Weighted absolute percentage error divides absolute unit error by total actual units. Fold boundaries are fourteen days apart so that each sale is scored once."
+    ],
+    "questions": [
+      [1, "What data decides which products are eligible for the retailer's benchmark?", "purchase volume in the first development window"],
+      [2, "What is the denominator when demand forecast errors are weighted by sales volume?", "total actual units"],
+      [2, "How far apart are the demand evaluation starting dates?", "fourteen days apart"]
+    ]
+  },
+  {
+    "slug": "engine-maintenance",
+    "title": "Turbofan prognostics field reference",
+    "pages": [
+      "Each engine in the archived development cohort runs until failure. During the official test the measured trajectory stops before failure. The target reported at the final measured cycle is the number of remaining cycles until failure. Entire engines are kept within a single development or validation partition.",
+      "The condition model consumes thirty consecutive sensor readings. A gated recurrent unit processes the sequence, and a tree model ingests rolling summaries. Training labels are capped at 125 cycles. Official test labels are evaluated without clipping."
+    ],
+    "questions": [
+      [1, "What grouping stops readings from the same aircraft engine entering both development and validation?", "Entire engines"],
+      [2, "How many time steps does the recurrent health model see?", "thirty consecutive sensor readings"],
+      [2, "What is the maximum remaining cycle target the models are allowed to train on?", "125 cycles"]
+    ]
+  },
+  {
+    "slug": "document-indexing",
+    "title": "Document assistant ingestion guide",
+    "pages": [
+      "For text-native PDFs the loader reads text page by page, preserving the source filename and page number. When a scan has insufficient text, the image is passed to OCR. Table scraping stores structured cell content with page metadata. The workspace attaches a document identifier to each chunk.",
+      "The dense index stores one vector per overlapping text chunk. It is rebuilt from the approved documents when the embedding model changes. The development parser uses chunks of one thousand characters with a two hundred character overlap. Retrieval logs capture source IDs so citations can be audited."
+    ],
+    "questions": [
+      [1, "What processing handles scanned pages with little directly extractable text?", "image is passed to OCR"],
+      [2, "How much shared text is kept between adjacent pieces in the development parser?", "two hundred character overlap"],
+      [2, "Which model change requires regenerating the dense index?", "when the embedding model changes"]
+    ]
+  },
+  {
+    "slug": "retrieval-evaluation",
+    "title": "Evidence retrieval scoring guide",
+    "pages": [
+      "Annotators record the expected source, page and supporting phrase for each question. Hit rate is the share of questions for which at least one judged supporting chunk appears within the cutoff. The benchmark excludes questions without a known answer when calculating hit rate.",
+      "Reciprocal rank is the inverse position of the first valid result. A missing hit contributes zero. The evaluator compares dense-only search with cross-encoder reranking on the same corpus. Questions can match the right PDF while missing the evidence on the correct page."
+    ],
+    "questions": [
+      [1, "How does a grader recognize a successful retrieval for a question?", "at least one judged supporting chunk"],
+      [1, "Which query type is omitted from hit-rate scoring?", "questions without a known answer"],
+      [2, "What number is assigned if there is no useful retrieved passage?", "missing hit contributes zero"]
+    ]
+  },
+  {
+    "slug": "mobile-road-survey",
+    "title": "Road survey mobile capture checklist",
+    "pages": [
+      "A phone stores the image and the location for each road survey. The capture module discards location fixes with accuracy worse than 50 meters. A confirmed pothole can be attached to the local offline record. GPS precision and capture timestamp remain available for review.",
+      "The mobile classifier reads images resized to 224 by 224 pixels. The exported weights use 16-bit floating point storage. Image classification is separate from the dashboard status workflow for municipal reports. Device tests cover dry asphalt, night scenes and wet roads."
+    ],
+    "questions": [
+      [1, "How inaccurate can a GPS fix be before road capture rejects it?", "worse than 50 meters"],
+      [2, "What is the input resolution of the offline road image model?", "224 by 224 pixels"],
+      [2, "Which numeric representation is used in the exported phone model?", "16-bit floating point"]
+    ]
+  },
+  {
+    "slug": "freight-estimation",
+    "title": "Quotation freight estimation checklist",
+    "pages": [
+      "The quotation workbook records the customer destination, dispatch plant and price for each line item. Compute driving distance with the heavy-vehicle routing profile between the two postal codes. Cached distances support quote turnaround even when the routing provider is slow.",
+      "Check component totals against the approved cost sheet. Keep GST separate from the base price, and record freight independently of material cost. The tender comparison table includes competing products and documents the selected plant for each valid configuration."
+    ],
+    "questions": [
+      [1, "Which routing configuration is appropriate for pipes shipped by truck?", "heavy-vehicle routing profile"],
+      [1, "What helps produce a freight quote when the distance provider is responding slowly?", "Cached distances"],
+      [2, "Where should the tax amount appear relative to the price before tax?", "GST separate from the base price"]
+    ]
+  },
+  {
+    "slug": "model-monitoring",
+    "title": "Model operations monitoring checklist",
+    "pages": [
+      "A deployment health endpoint verifies that the serialized model can be loaded. Score service latency uses warmed single-request timings, with the transport recorded in the benchmark. Report both median and 95th percentile timings. Record input validation failures separately.",
+      "A distribution alarm checks changes in score frequencies over fixed reference bins. Each monitoring report also includes recent sample volume. A drift increase is investigated alongside changes in collection or product mix before changing the approval policy."
+    ],
+    "questions": [
+      [1, "How does the readiness check establish that an inference server can start scoring?", "serialized model can be loaded"],
+      [1, "What two summary statistics are required for request timing?", "median and 95th percentile"],
+      [2, "What context should analysts assess when seeing a distribution alarm?", "changes in collection or product mix"]
+    ]
+  }
+]

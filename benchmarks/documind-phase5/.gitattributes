@@ -1,0 +1,6 @@
+* text=auto eol=lf
+/benchmark_corpus.json -text !eol
+/artifacts/metrics.json -text !eol
+/artifacts/query_results.csv -text !eol
+/artifacts/minilm_metrics.json -text !eol
+/artifacts/minilm_query_results.csv -text !eol

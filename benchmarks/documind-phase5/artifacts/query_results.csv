@@ -1,0 +1,31 @@
+question,source,page,evidence,dense_rank,reranked_rank
+What evidence period is required for an applicant who earns inconsistently?,credit-underwriting.pdf,1,six consecutive months of bank statements,1,1
+How much of approved principal can the expected credit losses consume?,credit-underwriting.pdf,2,six percent of approved principal,1,1
+Which reference bands are reused for the loan population drift calculation?,credit-underwriting.pdf,2,development score bands,1,2
+When does a card alert expire if it is still in the human review queue?,card-operations.pdf,1,expires after 48 hours,1,1
+What penalty applies to one legitimate purchase that triggers an alert?,card-operations.pdf,2,five per false alarm,2,1
+Which test compares the mistakes of two fraud decision rules on identical examples?,card-operations.pdf,2,exact McNemar test,1,1
+What exception occurs in the simulation when there are no units available to ship?,warehouse-replenishment.pdf,1,lost sales,4,1
+How is inventory position defined for an open order?,warehouse-replenishment.pdf,1,units on hand plus units on order,1,1
+Why does the buyer use a two-week coverage window?,warehouse-replenishment.pdf,2,both supplier lead time and the review interval,1,6
+What data decides which products are eligible for the retailer's benchmark?,demand-evaluation.pdf,1,purchase volume in the first development window,2,4
+What is the denominator when demand forecast errors are weighted by sales volume?,demand-evaluation.pdf,2,total actual units,1,1
+How far apart are the demand evaluation starting dates?,demand-evaluation.pdf,2,fourteen days apart,1,1
+What grouping stops readings from the same aircraft engine entering both development and validation?,engine-maintenance.pdf,1,Entire engines,1,1
+How many time steps does the recurrent health model see?,engine-maintenance.pdf,2,thirty consecutive sensor readings,1,1
+What is the maximum remaining cycle target the models are allowed to train on?,engine-maintenance.pdf,2,125 cycles,2,2
+What processing handles scanned pages with little directly extractable text?,document-indexing.pdf,1,image is passed to OCR,1,1
+How much shared text is kept between adjacent pieces in the development parser?,document-indexing.pdf,2,two hundred character overlap,1,1
+Which model change requires regenerating the dense index?,document-indexing.pdf,2,when the embedding model changes,1,1
+How does a grader recognize a successful retrieval for a question?,retrieval-evaluation.pdf,1,at least one judged supporting chunk,2,1
+Which query type is omitted from hit-rate scoring?,retrieval-evaluation.pdf,1,questions without a known answer,1,1
+What number is assigned if there is no useful retrieved passage?,retrieval-evaluation.pdf,2,missing hit contributes zero,1,1
+How inaccurate can a GPS fix be before road capture rejects it?,mobile-road-survey.pdf,1,worse than 50 meters,1,1
+What is the input resolution of the offline road image model?,mobile-road-survey.pdf,2,224 by 224 pixels,1,2
+Which numeric representation is used in the exported phone model?,mobile-road-survey.pdf,2,16-bit floating point,1,1
+Which routing configuration is appropriate for pipes shipped by truck?,freight-estimation.pdf,1,heavy-vehicle routing profile,1,1
+What helps produce a freight quote when the distance provider is responding slowly?,freight-estimation.pdf,1,Cached distances,1,1
+Where should the tax amount appear relative to the price before tax?,freight-estimation.pdf,2,GST separate from the base price,1,1
+How does the readiness check establish that an inference server can start scoring?,model-monitoring.pdf,1,serialized model can be loaded,1,5
+What two summary statistics are required for request timing?,model-monitoring.pdf,1,median and 95th percentile,1,1
+What context should analysts assess when seeing a distribution alarm?,model-monitoring.pdf,2,changes in collection or product mix,1,1
