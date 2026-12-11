@@ -33,23 +33,21 @@
         "https://www.energy.gov/sites/prod/files/2014/05/f16/maintain_pumping_systemsts5.pdf",
         "https://www.energy.gov/sites/prod/files/2014/05/f16/match_pumps_to_system.pdf",
         "https://www.energy.gov/sites/prod/files/2014/05/f16/optimize_parallel_pumping.pdf",
-        "https://www.energy.gov/sites/prod/files/2014/05/f16/pump_selection.pdf"
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/pump_selection.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/reduce_pumping_costs.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/efficient_centrifug_pumps.pdf"
       ]
     },
     {
-      "catalog": "https://archive.fdic.gov/cbrowse?parentId=fdic%3A6547&start=0",
-      "issuer": "FDIC",
+      "catalog": "https://www.federalreserve.gov/publications/other-reports.htm",
+      "issuer": "Federal Reserve",
       "urls": [
-        "https://archive.fdic.gov/view/fdic/6623/fdic_6623_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6630/fdic_6630_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6613/fdic_6613_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6584/fdic_6584_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6617/fdic_6617_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6638/fdic_6638_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6596/fdic_6596_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6579/fdic_6579_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6602/fdic_6602_DS1.pdf",
-        "https://archive.fdic.gov/view/fdic/6574/fdic_6574_DS1.pdf"
+        "https://www.federalreserve.gov/econresdata/feds/2015/files/2015103pap.pdf",
+        "https://www.federalreserve.gov/econres/feds/files/2017072pap.pdf",
+        "https://www.federalreserve.gov/publications/files/ccprofit2020.pdf",
+        "https://www.federalreserve.gov/econres/feds/files/2026048pap.pdf",
+        "https://www.federalreserve.gov/publications/files/financial-stability-report-20260508.pdf",
+        "https://www.federalreserve.gov/data/documents/sloos-202210-fullreport.pdf"
       ]
     },
     {
@@ -59,7 +57,9 @@
         "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
         "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
         "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
-        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf"
+        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
+        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8367.pdf",
+        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8332.pdf"
       ]
     }
   ]
