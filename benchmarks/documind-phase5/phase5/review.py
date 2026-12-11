@@ -113,7 +113,7 @@ def report(run, provenance):
               "ollama_stages": receipts,
               "human_audit": {"status": "pending_human_ratings", "questions": len(mapping["assignments"]),
                               "sample_sha256": mapping["sample_sha256"], "agreement": None},
-              "artifacts": {"run_directory": run.relative_to(ROOT).as_posix(),
+              "artifacts": {"run_directory": run.resolve().relative_to(ROOT).as_posix(),
                             "retrieval_sha256": digest(run / "retrieval.json")}}
     write_json(run / "evaluation.json", result)
     write_json(ROOT / "artifacts" / f"phase5-summary-{date}.json", result)
