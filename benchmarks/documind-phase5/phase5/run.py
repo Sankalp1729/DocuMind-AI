@@ -28,8 +28,16 @@ def git(*args):
 def frozen_sources():
     if git("status", "--porcelain"):
         raise ValueError("Commit the benchmark implementation before running it.")
+    prefix = git("rev-parse", "--show-prefix").decode().strip()
+    protocol_commit = PROTOCOL_COMMIT
+    if prefix:
+        protocol_commit = git(
+            "log", "-1", "--format=%H", "--fixed-strings", f"--grep=Source-Commit: {PROTOCOL_COMMIT}", "HEAD"
+        ).decode().strip()
+        if not protocol_commit:
+            raise ValueError("The frozen benchmark commit is unavailable. Fetch the full repository history.")
     for name in FROZEN:
-        if (ROOT / name).read_bytes() != git("show", f"{PROTOCOL_COMMIT}:{name}"):
+        if (ROOT / name).read_bytes() != git("show", f"{protocol_commit}:{prefix}{name}"):
             raise ValueError(f"The frozen benchmark input changed: {name}")
     return {name: digest(ROOT / name) for name in FROZEN}
 

@@ -1,0 +1,2772 @@
+{
+  "command": [
+    "python.exe",
+    "-B",
+    "-u",
+    "-m",
+    "phase5.posthoc_retrieval",
+    "--frozen-run",
+    "artifacts/phase5-run-20261211T033240.8897401Z",
+    "--public-pdfs",
+    "artifacts/phase5-posthoc-2026-12-11/public-pdfs-pinned",
+    "--output",
+    "artifacts/phase5-posthoc-2026-12-11/retrieval-comparison.json"
+  ],
+  "git_commit": "3d44e65f21cfbefc1c6f4e78ef68e9c9329ab4bf",
+  "protocol_commit": "d477f4db88d7e093453701bd124909b548b15afe",
+  "timestamp_utc": "2026-12-11T11:15:02.337743+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "os": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.2.2",
+    "transformers": "4.56.2",
+    "sentence-transformers": "5.5.1",
+    "faiss-cpu": "1.14.2",
+    "pymupdf": "1.27.1",
+    "reportlab": "4.0.9",
+    "onnxruntime": "1.23.2",
+    "langchain-community": "0.4.2",
+    "langchain-huggingface": "1.2.2",
+    "langchain-text-splitters": "1.1.2",
+    "Pillow": "10.2.0",
+    "huggingface-hub": "0.34.4"
+  },
+  "study": "post-hoc",
+  "frozen_retrieval_sha256": "400f1333b251c359f3ffcf44617f08393b6768afff88e059082df1c7ce939eb2",
+  "source_list_sha256": "1fa10f4ff18df0b19ef6269a523915cf8e687e134b492cd7670761b6399d0d1f",
+  "download_receipt_sha256": "147e2e81e468e244ff980a6ef826a26c42c89372aa709431ead86e9e7684a5b9",
+  "seed": 572401,
+  "bootstrap": {
+    "seed": 271828,
+    "draws": 2000,
+    "confidence_level": 0.95
+  },
+  "model_sha256": "2059d8ef0b6e935b4845e11b38c9af9e9e2e7b91f69fc99efe03254e0a7da8d3",
+  "dense_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "threads": 3,
+  "distractor_sources": [
+    {
+      "file": "fhwa-hif19028.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19028.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19028.pdf",
+      "sha256": "401b936f79eebfd45ad83cd9eb233dd608cc53558cd349179d47a694bfdad5f9",
+      "bytes": 141788,
+      "total_pages": 20,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19029.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19029.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19029.pdf",
+      "sha256": "8b592095d519314e70879d331565c71f3b4df5ff062f563082610abbb63c3f1f",
+      "bytes": 163380,
+      "total_pages": 26,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19030.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19030.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19030.pdf",
+      "sha256": "e72e8726874864b90b50747861ccd7aadeb9795e832dc8fc74d874098ea4e4d1",
+      "bytes": 145076,
+      "total_pages": 22,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19031.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19031.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19031.pdf",
+      "sha256": "c2ede1cd2091e0b8b210044fdab299dc8302de0a5331cb7df928d052b5c528e5",
+      "bytes": 170014,
+      "total_pages": 28,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19032.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19032.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19032.pdf",
+      "sha256": "74aab84d68acb58edaa46c0bb5b929a819010fc73fc72dbfb24ccb2429530260",
+      "bytes": 130378,
+      "total_pages": 18,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19034.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19034.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19034.pdf",
+      "sha256": "e735966d08ed509df4651e24b7ce86a21a4347eab3f38d6c14fb82623dac4248",
+      "bytes": 141486,
+      "total_pages": 22,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19035.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19035.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19035.pdf",
+      "sha256": "81817cca7d6922e6a73fc7f6eceb31a0b48ee21d0b4c1e84127feaab31e5e496",
+      "bytes": 151522,
+      "total_pages": 26,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19036.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19036.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19036.pdf",
+      "sha256": "4b4149cbbbb8ba54863c99f48a7630f83e6551b19f1d0eb3a0590da22335907c",
+      "bytes": 157466,
+      "total_pages": 26,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19037.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19037.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19037.pdf",
+      "sha256": "396731f1bb6fc0363721506ef8775d52b65803b4361bcfca7b1191c40b52c697",
+      "bytes": 156258,
+      "total_pages": 28,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "fhwa-hif19038.pdf",
+      "issuer": "FHWA",
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19038.pdf",
+      "download_url": "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19038.pdf",
+      "sha256": "4d8fdc6766e390a730af86fc2a940d2ff98f9c898eca3aa472ef2a522f7870c5",
+      "bytes": 138176,
+      "total_pages": 22,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "doe-adjust_speed_pumping.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/adjust_speed_pumping.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/adjust_speed_pumping.pdf",
+      "sha256": "33fe18c87496f74f33b052db2ae573031cf47ae579cb449e82fc88c6354d39a3",
+      "bytes": 282980,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-pumping1_conduct.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pumping1_conduct.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pumping1_conduct.pdf",
+      "sha256": "d1c8d1b6338db4f399600ce9769fa02d05c2451865c2e13e4b0a5491e0440bf9",
+      "bytes": 220962,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-centrifug_pumps_control.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/centrifug_pumps_control.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/centrifug_pumps_control.pdf",
+      "sha256": "624cd210e641448fb7b1436cc132dbd9e3a8542149105a4877cbcaeefb377f54",
+      "bytes": 251770,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-control_valves_pumping_ts10.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/control_valves_pumping_ts10.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/control_valves_pumping_ts10.pdf",
+      "sha256": "110b81f2300ad21237dcd404fcece1a4915ca2e9f990b941eb609d0b8e42db23",
+      "bytes": 242741,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-maintain_pumping_systemsts5.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/maintain_pumping_systemsts5.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/maintain_pumping_systemsts5.pdf",
+      "sha256": "0c0681836d221de83aee511fefed0012d158204e5c2ad54fbfcfdc42edb27044",
+      "bytes": 233358,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-match_pumps_to_system.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/match_pumps_to_system.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/match_pumps_to_system.pdf",
+      "sha256": "205977807a379f597efcda230be4e9c5d383ea11d1445c76467d7a1411381c14",
+      "bytes": 205063,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-optimize_parallel_pumping.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/optimize_parallel_pumping.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/optimize_parallel_pumping.pdf",
+      "sha256": "7a3689f953ea9baa37b032a6f86ecb4db1214b945b8fb0be4287f7b3829667c6",
+      "bytes": 276915,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-pump_selection.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump_selection.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump_selection.pdf",
+      "sha256": "8d20162652802755882513933305414bdcab37db259cc2d9b0c13a4e2285b439",
+      "bytes": 204789,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-reduce_pumping_costs.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/reduce_pumping_costs.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/reduce_pumping_costs.pdf",
+      "sha256": "e77579152b36363516d2284c77c60d1102b2c4b233ee4e3ff60ce6e245d029fd",
+      "bytes": 214275,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "doe-efficient_centrifug_pumps.pdf",
+      "issuer": "DOE",
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/efficient_centrifug_pumps.pdf",
+      "download_url": "https://www.energy.gov/sites/prod/files/2014/05/f16/efficient_centrifug_pumps.pdf",
+      "sha256": "d875a5478d7ac052a3d0533f734e39dc4c92d7de5d0f4f40fb99c3b00acdf1da",
+      "bytes": 226648,
+      "total_pages": 2,
+      "indexed_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "federal reserve-2015103pap.pdf",
+      "issuer": "Federal Reserve",
+      "catalog": "https://www.federalreserve.gov/publications/other-reports.htm",
+      "url": "https://www.federalreserve.gov/econresdata/feds/2015/files/2015103pap.pdf",
+      "download_url": "https://www.federalreserve.gov/econresdata/feds/2015/files/2015103pap.pdf",
+      "sha256": "fd8665918e0d07e596a97f2e7f438df55ec7b8cd8608d5889f9c5556fa0bfa60",
+      "bytes": 455419,
+      "total_pages": 57,
+      "indexed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "federal reserve-2017072pap.pdf",
+      "issuer": "Federal Reserve",
+      "catalog": "https://www.federalreserve.gov/publications/other-reports.htm",
+      "url": "https://www.federalreserve.gov/econres/feds/files/2017072pap.pdf",
+      "download_url": "https://www.federalreserve.gov/econres/feds/files/2017072pap.pdf",
+      "sha256": "6d457293f1738704b673795b86a196a4ea77f36e8e45a9ffdee4accf1c0be130",
+      "bytes": 403895,
+      "total_pages": 32,
+      "indexed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "federal reserve-ccprofit2020.pdf",
+      "issuer": "Federal Reserve",
+      "catalog": "https://www.federalreserve.gov/publications/other-reports.htm",
+      "url": "https://www.federalreserve.gov/publications/files/ccprofit2020.pdf",
+      "download_url": "https://www.federalreserve.gov/publications/files/ccprofit2020.pdf",
+      "sha256": "36b3d041a9a5735abedaa202119d9fc0570cea801587417f8fa86299bb4d4663",
+      "bytes": 1768303,
+      "total_pages": 18,
+      "indexed_pages": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "file": "federal reserve-2026048pap.pdf",
+      "issuer": "Federal Reserve",
+      "catalog": "https://www.federalreserve.gov/publications/other-reports.htm",
+      "url": "https://www.federalreserve.gov/econres/feds/files/2026048pap.pdf",
+      "download_url": "https://www.federalreserve.gov/econres/feds/files/2026048pap.pdf",
+      "sha256": "b3a9bd1e2a699c5eb6ad21526a73782870ac5bc349d83db7914e6db113a8a24c",
+      "bytes": 560991,
+      "total_pages": 18,
+      "indexed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "federal reserve-financial-stability-report-20260508.pdf",
+      "issuer": "Federal Reserve",
+      "catalog": "https://www.federalreserve.gov/publications/other-reports.htm",
+      "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20260508.pdf",
+      "download_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20260508.pdf",
+      "sha256": "1aabf0182706b17f9ff46b14853fa06d863fe1327e1402aa66e73294572a53da",
+      "bytes": 5058504,
+      "total_pages": 71,
+      "indexed_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "file": "federal reserve-sloos-202210-fullreport.pdf",
+      "issuer": "Federal Reserve",
+      "catalog": "https://www.federalreserve.gov/publications/other-reports.htm",
+      "url": "https://www.federalreserve.gov/data/documents/sloos-202210-fullreport.pdf",
+      "download_url": "https://www.federalreserve.gov/data/documents/sloos-202210-fullreport.pdf",
+      "sha256": "824173110bace2b41c595b77ffe7edb76dc391bb3053ce5270cc9e457e57f03e",
+      "bytes": 654718,
+      "total_pages": 53,
+      "indexed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "nist-NIST.AI.100-1.pdf",
+      "issuer": "NIST",
+      "catalog": "https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-resources",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "download_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "sha256": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1",
+      "bytes": 1946127,
+      "total_pages": 48,
+      "indexed_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "file": "nist-NIST.AI.600-1.pdf",
+      "issuer": "NIST",
+      "catalog": "https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-resources",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "download_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "sha256": "6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a",
+      "bytes": 1174643,
+      "total_pages": 64,
+      "indexed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "nist-NIST.SP.1270.pdf",
+      "issuer": "NIST",
+      "catalog": "https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-resources",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
+      "download_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
+      "sha256": "334042ba11ed24d7446cc31967e6e1eb4921f50a17eec4eb14ef1bff078f1e09",
+      "bytes": 1705944,
+      "total_pages": 86,
+      "indexed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "file": "nist-NIST.IR.8312.pdf",
+      "issuer": "NIST",
+      "catalog": "https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-resources",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
+      "download_url": "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
+      "sha256": "cbfd3f8cd92a3dd01affdab036e9c30aa878588b336c6cba0938a9892a564546",
+      "bytes": 1601942,
+      "total_pages": 43,
+      "indexed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "authored": {
+    "documents": 10,
+    "pages": 20,
+    "chunks": 20,
+    "index_build_ms": {
+      "dense": 776.8642,
+      "bm25": 1.4107
+    },
+    "serialized_bytes": {
+      "shared_chunk_store": 7603,
+      "faiss": 30765,
+      "bm25": 11106
+    },
+    "metrics": {
+      "all": {
+        "questions": 85,
+        "dense": {
+          "hit_at_1": {
+            "estimate": 0.8705882352941177,
+            "ci_low": 0.8172043010752689,
+            "ci_high": 0.9285714285714286
+          },
+          "hit_at_3": {
+            "estimate": 0.9882352941176471,
+            "ci_low": 0.9642857142857143,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.7058823529411765,
+            "ci_low": 0.6585365853658537,
+            "ci_high": 0.75
+          },
+          "complete_at_3": {
+            "estimate": 0.9529411764705882,
+            "ci_low": 0.9195402298850575,
+            "ci_high": 0.9879518072289156
+          },
+          "complete_at_5": {
+            "estimate": 0.9882352941176471,
+            "ci_low": 0.9651162790697675,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.9303921568627452,
+            "ci_low": 0.9003784081796311,
+            "ci_high": 0.9625
+          }
+        },
+        "bge": {
+          "hit_at_1": {
+            "estimate": 0.9176470588235294,
+            "ci_low": 0.8734177215189873,
+            "ci_high": 0.9642857142857143
+          },
+          "hit_at_3": {
+            "estimate": 0.9647058823529412,
+            "ci_low": 0.9294117647058824,
+            "ci_high": 0.9893617021276596
+          },
+          "hit_at_5": {
+            "estimate": 0.9882352941176471,
+            "ci_low": 0.9642857142857143,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.7411764705882353,
+            "ci_low": 0.6987951807228916,
+            "ci_high": 0.7857142857142857
+          },
+          "complete_at_3": {
+            "estimate": 0.9529411764705882,
+            "ci_low": 0.9195402298850575,
+            "ci_high": 0.9878085512782838
+          },
+          "complete_at_5": {
+            "estimate": 0.9764705882352941,
+            "ci_low": 0.9479166666666666,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.9484313725490197,
+            "ci_low": 0.9186019332577047,
+            "ci_high": 0.9772727272727273
+          }
+        },
+        "bge_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.04705882352941171,
+            "ci_low": -0.013366581777022876,
+            "ci_high": 0.1071428571428571
+          },
+          "hit_at_3": {
+            "estimate": -0.02352941176470591,
+            "ci_low": -0.05815663474692199,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": -0.0117647058823529,
+            "ci_low": -0.0357142857142857,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.03529411764705881,
+            "ci_low": -0.023255813953488413,
+            "ci_high": 0.08536585365853655
+          },
+          "complete_at_3": {
+            "estimate": 0.0,
+            "ci_low": -0.04761904761904756,
+            "ci_high": 0.0449438202247191
+          },
+          "complete_at_5": {
+            "estimate": -0.01176470588235301,
+            "ci_low": -0.03571428571428581,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.018039215686274424,
+            "ci_low": -0.013053618970263126,
+            "ci_high": 0.0473311138854207
+          }
+        },
+        "bm25": {
+          "hit_at_1": {
+            "estimate": 0.788235294117647,
+            "ci_low": 0.7037037037037037,
+            "ci_high": 0.872370995353387
+          },
+          "hit_at_3": {
+            "estimate": 0.9294117647058824,
+            "ci_low": 0.8765397419891802,
+            "ci_high": 0.9761904761904762
+          },
+          "hit_at_5": {
+            "estimate": 0.9647058823529412,
+            "ci_low": 0.9285714285714286,
+            "ci_high": 0.9894736842105263
+          },
+          "complete_at_1": {
+            "estimate": 0.611764705882353,
+            "ci_low": 0.5332911392405064,
+            "ci_high": 0.6923076923076923
+          },
+          "complete_at_3": {
+            "estimate": 0.9176470588235294,
+            "ci_low": 0.8607594936708861,
+            "ci_high": 0.975
+          },
+          "complete_at_5": {
+            "estimate": 0.9529411764705882,
+            "ci_low": 0.9166666666666666,
+            "ci_high": 0.9879518072289156
+          },
+          "mrr_at_8": {
+            "estimate": 0.858627450980392,
+            "ci_low": 0.8019084664984579,
+            "ci_high": 0.9133333333333333
+          }
+        },
+        "bm25_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.08235294117647063,
+            "ci_low": -0.16470588235294115,
+            "ci_high": 0.0
+          },
+          "hit_at_3": {
+            "estimate": -0.05882352941176472,
+            "ci_low": -0.11111111111111116,
+            "ci_high": -0.01190476190476197
+          },
+          "hit_at_5": {
+            "estimate": -0.03529411764705881,
+            "ci_low": -0.0714285714285714,
+            "ci_high": -0.010526315789473717
+          },
+          "complete_at_1": {
+            "estimate": -0.09411764705882353,
+            "ci_low": -0.1710866606170598,
+            "ci_high": -0.011490987460815054
+          },
+          "complete_at_3": {
+            "estimate": -0.03529411764705881,
+            "ci_low": -0.08141928864569083,
+            "ci_high": 0.01176470588235301
+          },
+          "complete_at_5": {
+            "estimate": -0.03529411764705892,
+            "ci_low": -0.0714285714285714,
+            "ci_high": -0.010526315789473717
+          },
+          "mrr_at_8": {
+            "estimate": -0.07176470588235329,
+            "ci_low": -0.12267748151118245,
+            "ci_high": -0.021020208736299152
+          }
+        },
+        "random": {
+          "hit_at_1": {
+            "estimate": 0.047058823529411764,
+            "ci_low": 0.0,
+            "ci_high": 0.0975609756097561
+          },
+          "hit_at_3": {
+            "estimate": 0.24705882352941178,
+            "ci_low": 0.18823529411764706,
+            "ci_high": 0.3058823529411765
+          },
+          "hit_at_5": {
+            "estimate": 0.29411764705882354,
+            "ci_low": 0.2375,
+            "ci_high": 0.3522727272727273
+          },
+          "complete_at_1": {
+            "estimate": 0.047058823529411764,
+            "ci_low": 0.0,
+            "ci_high": 0.0975609756097561
+          },
+          "complete_at_3": {
+            "estimate": 0.18823529411764706,
+            "ci_low": 0.14444444444444443,
+            "ci_high": 0.2345679012345679
+          },
+          "complete_at_5": {
+            "estimate": 0.24705882352941178,
+            "ci_low": 0.18602497846683896,
+            "ci_high": 0.3125
+          },
+          "mrr_at_8": {
+            "estimate": 0.15837535014005608,
+            "ci_low": 0.12138062169312168,
+            "ci_high": 0.1974004241926655
+          }
+        },
+        "random_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.8235294117647058,
+            "ci_low": -0.894736842105263,
+            "ci_high": -0.7581881533101048
+          },
+          "hit_at_3": {
+            "estimate": -0.7411764705882353,
+            "ci_low": -0.8023291702555269,
+            "ci_high": -0.6790013227513229
+          },
+          "hit_at_5": {
+            "estimate": -0.7058823529411764,
+            "ci_low": -0.7625,
+            "ci_high": -0.6477272727272727
+          },
+          "complete_at_1": {
+            "estimate": -0.6588235294117648,
+            "ci_low": -0.7284204793028323,
+            "ci_high": -0.5888888888888889
+          },
+          "complete_at_3": {
+            "estimate": -0.7647058823529411,
+            "ci_low": -0.8,
+            "ci_high": -0.7325581395348838
+          },
+          "complete_at_5": {
+            "estimate": -0.7411764705882353,
+            "ci_low": -0.8045977011494253,
+            "ci_high": -0.6777688172043012
+          },
+          "mrr_at_8": {
+            "estimate": -0.7720168067226891,
+            "ci_low": -0.8243793554006967,
+            "ci_high": -0.7211808935248382
+          }
+        },
+        "random_expected_hit_at_3": 0.17368421052631577,
+        "random_expected_hit_at_5": 0.284829721362229
+      },
+      "legacy": {
+        "questions": 30,
+        "dense": {
+          "hit_at_1": {
+            "estimate": 0.8333333333333334,
+            "ci_low": 0.7333333333333333,
+            "ci_high": 0.9333333333333333
+          },
+          "hit_at_3": {
+            "estimate": 0.9666666666666667,
+            "ci_low": 0.9,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.8333333333333334,
+            "ci_low": 0.7333333333333333,
+            "ci_high": 0.9333333333333333
+          },
+          "complete_at_3": {
+            "estimate": 0.9666666666666667,
+            "ci_low": 0.9,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.9083333333333333,
+            "ci_low": 0.85,
+            "ci_high": 0.9666666666666667
+          }
+        },
+        "bge": {
+          "hit_at_1": {
+            "estimate": 0.8,
+            "ci_low": 0.7,
+            "ci_high": 0.9
+          },
+          "hit_at_3": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 0.9666666666666667
+          },
+          "hit_at_5": {
+            "estimate": 0.9666666666666667,
+            "ci_low": 0.9,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.8,
+            "ci_low": 0.7,
+            "ci_high": 0.9
+          },
+          "complete_at_3": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 0.9666666666666667
+          },
+          "complete_at_5": {
+            "estimate": 0.9666666666666667,
+            "ci_low": 0.9,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.8705555555555555,
+            "ci_low": 0.8055416666666666,
+            "ci_high": 0.9389166666666665
+          }
+        },
+        "bge_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.033333333333333326,
+            "ci_low": -0.16666666666666674,
+            "ci_high": 0.10000000000000009
+          },
+          "hit_at_3": {
+            "estimate": -0.06666666666666665,
+            "ci_low": -0.16666666666666663,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": -0.033333333333333326,
+            "ci_low": -0.09999999999999998,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": -0.033333333333333326,
+            "ci_low": -0.16666666666666674,
+            "ci_high": 0.10000000000000009
+          },
+          "complete_at_3": {
+            "estimate": -0.06666666666666665,
+            "ci_low": -0.16666666666666663,
+            "ci_high": 0.0
+          },
+          "complete_at_5": {
+            "estimate": -0.033333333333333326,
+            "ci_low": -0.09999999999999998,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": -0.0377777777777778,
+            "ci_low": -0.11891666666666666,
+            "ci_high": 0.0444444444444444
+          }
+        },
+        "bm25": {
+          "hit_at_1": {
+            "estimate": 0.6,
+            "ci_low": 0.4,
+            "ci_high": 0.7666666666666667
+          },
+          "hit_at_3": {
+            "estimate": 0.8333333333333334,
+            "ci_low": 0.7333333333333333,
+            "ci_high": 0.9333333333333333
+          },
+          "hit_at_5": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 0.9666666666666667
+          },
+          "complete_at_1": {
+            "estimate": 0.6,
+            "ci_low": 0.4,
+            "ci_high": 0.7666666666666667
+          },
+          "complete_at_3": {
+            "estimate": 0.8333333333333334,
+            "ci_low": 0.7333333333333333,
+            "ci_high": 0.9333333333333333
+          },
+          "complete_at_5": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 0.9666666666666667
+          },
+          "mrr_at_8": {
+            "estimate": 0.7133333333333332,
+            "ci_low": 0.5999722222222222,
+            "ci_high": 0.8300277777777776
+          }
+        },
+        "bm25_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.2333333333333334,
+            "ci_low": -0.4000000000000001,
+            "ci_high": -0.033333333333333326
+          },
+          "hit_at_3": {
+            "estimate": -0.1333333333333333,
+            "ci_low": -0.2333333333333334,
+            "ci_high": -0.033333333333333326
+          },
+          "hit_at_5": {
+            "estimate": -0.09999999999999998,
+            "ci_low": -0.19999999999999996,
+            "ci_high": -0.033333333333333326
+          },
+          "complete_at_1": {
+            "estimate": -0.2333333333333334,
+            "ci_low": -0.4000000000000001,
+            "ci_high": -0.033333333333333326
+          },
+          "complete_at_3": {
+            "estimate": -0.1333333333333333,
+            "ci_low": -0.2333333333333334,
+            "ci_high": -0.033333333333333326
+          },
+          "complete_at_5": {
+            "estimate": -0.09999999999999998,
+            "ci_low": -0.19999999999999996,
+            "ci_high": -0.033333333333333326
+          },
+          "mrr_at_8": {
+            "estimate": -0.19500000000000017,
+            "ci_low": -0.3005555555555556,
+            "ci_high": -0.0822222222222222
+          }
+        },
+        "random": {
+          "hit_at_1": {
+            "estimate": 0.06666666666666667,
+            "ci_low": 0.0,
+            "ci_high": 0.16666666666666666
+          },
+          "hit_at_3": {
+            "estimate": 0.26666666666666666,
+            "ci_low": 0.13333333333333333,
+            "ci_high": 0.43333333333333335
+          },
+          "hit_at_5": {
+            "estimate": 0.3333333333333333,
+            "ci_low": 0.2,
+            "ci_high": 0.4666666666666667
+          },
+          "complete_at_1": {
+            "estimate": 0.06666666666666667,
+            "ci_low": 0.0,
+            "ci_high": 0.16666666666666666
+          },
+          "complete_at_3": {
+            "estimate": 0.26666666666666666,
+            "ci_low": 0.13333333333333333,
+            "ci_high": 0.43333333333333335
+          },
+          "complete_at_5": {
+            "estimate": 0.3333333333333333,
+            "ci_low": 0.2,
+            "ci_high": 0.4666666666666667
+          },
+          "mrr_at_8": {
+            "estimate": 0.17948412698412702,
+            "ci_low": 0.09581448412698416,
+            "ci_high": 0.2708333333333333
+          }
+        },
+        "random_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.7666666666666667,
+            "ci_low": -0.9,
+            "ci_high": -0.6333333333333333
+          },
+          "hit_at_3": {
+            "estimate": -0.7,
+            "ci_low": -0.8333333333333334,
+            "ci_high": -0.5666666666666667
+          },
+          "hit_at_5": {
+            "estimate": -0.6666666666666667,
+            "ci_low": -0.8,
+            "ci_high": -0.5333333333333333
+          },
+          "complete_at_1": {
+            "estimate": -0.7666666666666667,
+            "ci_low": -0.9,
+            "ci_high": -0.6333333333333333
+          },
+          "complete_at_3": {
+            "estimate": -0.7,
+            "ci_low": -0.8333333333333334,
+            "ci_high": -0.5666666666666667
+          },
+          "complete_at_5": {
+            "estimate": -0.6666666666666667,
+            "ci_low": -0.8,
+            "ci_high": -0.5333333333333333
+          },
+          "mrr_at_8": {
+            "estimate": -0.7288492063492062,
+            "ci_low": -0.8382539682539683,
+            "ci_high": -0.614952380952381
+          }
+        },
+        "random_expected_hit_at_3": 0.15000000000000005,
+        "random_expected_hit_at_5": 0.25
+      },
+      "new": {
+        "questions": 55,
+        "dense": {
+          "hit_at_1": {
+            "estimate": 0.8909090909090909,
+            "ci_low": 0.8,
+            "ci_high": 0.9655318527177089
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.6363636363636364,
+            "ci_low": 0.5614035087719298,
+            "ci_high": 0.7017543859649122
+          },
+          "complete_at_3": {
+            "estimate": 0.9454545454545454,
+            "ci_low": 0.896551724137931,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9464285714285714,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.9424242424242424,
+            "ci_low": 0.8968214285714287,
+            "ci_high": 0.9818181818181818
+          }
+        },
+        "bge": {
+          "hit_at_1": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9444444444444444,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.7090909090909091,
+            "ci_low": 0.6739130434782609,
+            "ci_high": 0.7450980392156863
+          },
+          "complete_at_3": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9464285714285714,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9464285714285714,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.990909090909091,
+            "ci_low": 0.9722222222222222,
+            "ci_high": 1.0
+          }
+        },
+        "bge_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.09090909090909094,
+            "ci_low": 0.016666666666666715,
+            "ci_high": 0.1833796296296294
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.07272727272727275,
+            "ci_low": 0.016122631848438297,
+            "ci_high": 0.1568627450980392
+          },
+          "complete_at_3": {
+            "estimate": 0.036363636363636376,
+            "ci_low": 0.0,
+            "ci_high": 0.0847457627118644
+          },
+          "complete_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.048484848484848575,
+            "ci_low": 0.011111111111111072,
+            "ci_high": 0.09525827280064557
+          }
+        },
+        "bm25": {
+          "hit_at_1": {
+            "estimate": 0.8909090909090909,
+            "ci_low": 0.7894736842105263,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9423076923076923,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.6181818181818182,
+            "ci_low": 0.5357142857142857,
+            "ci_high": 0.7
+          },
+          "complete_at_3": {
+            "estimate": 0.9636363636363636,
+            "ci_low": 0.9180327868852459,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9464285714285714,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.9378787878787878,
+            "ci_low": 0.8786469298245614,
+            "ci_high": 1.0
+          }
+        },
+        "bm25_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.0,
+            "ci_low": -0.11476986128625472,
+            "ci_high": 0.11867796610169475
+          },
+          "hit_at_3": {
+            "estimate": -0.018181818181818188,
+            "ci_low": -0.05769230769230771,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": -0.018181818181818188,
+            "ci_low": -0.13207547169811318,
+            "ci_high": 0.10531015037593959
+          },
+          "complete_at_3": {
+            "estimate": 0.018181818181818188,
+            "ci_low": 0.0,
+            "ci_high": 0.05357142857142849
+          },
+          "complete_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": -0.00454545454545463,
+            "ci_low": -0.07371794871794879,
+            "ci_high": 0.06173885750156925
+          }
+        },
+        "random": {
+          "hit_at_1": {
+            "estimate": 0.03636363636363636,
+            "ci_low": 0.0,
+            "ci_high": 0.08620689655172414
+          },
+          "hit_at_3": {
+            "estimate": 0.23636363636363636,
+            "ci_low": 0.13793103448275862,
+            "ci_high": 0.3333333333333333
+          },
+          "hit_at_5": {
+            "estimate": 0.2727272727272727,
+            "ci_low": 0.18031967213114755,
+            "ci_high": 0.37505896226415064
+          },
+          "complete_at_1": {
+            "estimate": 0.03636363636363636,
+            "ci_low": 0.0,
+            "ci_high": 0.08620689655172414
+          },
+          "complete_at_3": {
+            "estimate": 0.14545454545454545,
+            "ci_low": 0.06349206349206349,
+            "ci_high": 0.2381211180124222
+          },
+          "complete_at_5": {
+            "estimate": 0.2,
+            "ci_low": 0.09610849056603782,
+            "ci_high": 0.3269230769230769
+          },
+          "mrr_at_8": {
+            "estimate": 0.14686147186147186,
+            "ci_low": 0.10235990652165285,
+            "ci_high": 0.19775396825396815
+          }
+        },
+        "random_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.8545454545454545,
+            "ci_low": -0.9491525423728814,
+            "ci_high": -0.74
+          },
+          "hit_at_3": {
+            "estimate": -0.7636363636363637,
+            "ci_low": -0.8620689655172413,
+            "ci_high": -0.6666666666666667
+          },
+          "hit_at_5": {
+            "estimate": -0.7272727272727273,
+            "ci_low": -0.8196803278688525,
+            "ci_high": -0.6249410377358494
+          },
+          "complete_at_1": {
+            "estimate": -0.6,
+            "ci_low": -0.6851851851851852,
+            "ci_high": -0.4918032786885246
+          },
+          "complete_at_3": {
+            "estimate": -0.8,
+            "ci_low": -0.8867924528301887,
+            "ci_high": -0.7
+          },
+          "complete_at_5": {
+            "estimate": -0.7818181818181817,
+            "ci_low": -0.8888888888888888,
+            "ci_high": -0.6599772727272728
+          },
+          "mrr_at_8": {
+            "estimate": -0.7955627705627706,
+            "ci_low": -0.870536507773741,
+            "ci_high": -0.7049128898635478
+          }
+        },
+        "random_expected_hit_at_3": 0.18660287081339708,
+        "random_expected_hit_at_5": 0.3038277511961722
+      },
+      "multi": {
+        "questions": 15,
+        "dense": {
+          "hit_at_1": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.8,
+            "ci_low": 0.6153846153846154,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.9666666666666667,
+            "ci_low": 0.9,
+            "ci_high": 1.0
+          }
+        },
+        "bge": {
+          "hit_at_1": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          }
+        },
+        "bge_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.06666666666666665,
+            "ci_low": 0.0,
+            "ci_high": 0.19999999999999996
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.1333333333333333,
+            "ci_low": 0.0,
+            "ci_high": 0.33333333333333326
+          },
+          "complete_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.033333333333333326,
+            "ci_low": 0.0,
+            "ci_high": 0.09999999999999998
+          }
+        },
+        "bm25": {
+          "hit_at_1": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          }
+        },
+        "bm25_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.06666666666666665,
+            "ci_low": 0.0,
+            "ci_high": 0.19999999999999996
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.1333333333333333,
+            "ci_low": 0.0,
+            "ci_high": 0.33333333333333326
+          },
+          "complete_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.033333333333333326,
+            "ci_low": 0.0,
+            "ci_high": 0.09999999999999998
+          }
+        },
+        "random": {
+          "hit_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_3": {
+            "estimate": 0.3333333333333333,
+            "ci_low": 0.08333333333333333,
+            "ci_high": 0.6
+          },
+          "hit_at_5": {
+            "estimate": 0.4,
+            "ci_low": 0.15384615384615385,
+            "ci_high": 0.6254464285714262
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_5": {
+            "estimate": 0.13333333333333333,
+            "ci_low": 0.0,
+            "ci_high": 0.2857142857142857
+          },
+          "mrr_at_8": {
+            "estimate": 0.17896825396825397,
+            "ci_low": 0.08569196428571431,
+            "ci_high": 0.2861476934523808
+          }
+        },
+        "random_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.9333333333333333,
+            "ci_low": -1.0,
+            "ci_high": -0.8
+          },
+          "hit_at_3": {
+            "estimate": -0.6666666666666667,
+            "ci_low": -0.9166666666666666,
+            "ci_high": -0.4
+          },
+          "hit_at_5": {
+            "estimate": -0.6,
+            "ci_low": -0.8461538461538461,
+            "ci_high": -0.3745535714285739
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": -0.8,
+            "ci_low": -1.0,
+            "ci_high": -0.6153846153846154
+          },
+          "complete_at_5": {
+            "estimate": -0.8,
+            "ci_low": -1.0,
+            "ci_high": -0.5333333333333334
+          },
+          "mrr_at_8": {
+            "estimate": -0.7876984126984127,
+            "ci_low": -0.9039328231292516,
+            "ci_high": -0.6805497198879552
+          }
+        },
+        "random_expected_hit_at_3": 0.2842105263157895,
+        "random_expected_hit_at_5": 0.4473684210526317
+      }
+    },
+    "latency_ms": {
+      "dense": {
+        "p50": 25.3413,
+        "p95": 91.15471999999997
+      },
+      "bge": {
+        "p50": 564.7498,
+        "p95": 835.78244
+      },
+      "bm25": {
+        "p50": 0.3954,
+        "p95": 0.8606399999999998
+      },
+      "random": {
+        "p50": 0.0288,
+        "p95": 0.05329999999999999
+      }
+    }
+  },
+  "with_distractors": {
+    "documents": 40,
+    "pages": 200,
+    "chunks": 648,
+    "index_build_ms": {
+      "dense": 42778.4795,
+      "bm25": 69.0692
+    },
+    "serialized_bytes": {
+      "shared_chunk_store": 509818,
+      "faiss": 995373,
+      "bm25": 359453
+    },
+    "metrics": {
+      "all": {
+        "questions": 85,
+        "dense": {
+          "hit_at_1": {
+            "estimate": 0.8,
+            "ci_low": 0.7471264367816092,
+            "ci_high": 0.862528409090909
+          },
+          "hit_at_3": {
+            "estimate": 0.9529411764705882,
+            "ci_low": 0.9213483146067416,
+            "ci_high": 0.9873417721518988
+          },
+          "hit_at_5": {
+            "estimate": 0.9647058823529412,
+            "ci_low": 0.9333333333333333,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.6352941176470588,
+            "ci_low": 0.5882352941176471,
+            "ci_high": 0.6823529411764706
+          },
+          "complete_at_3": {
+            "estimate": 0.8941176470588236,
+            "ci_low": 0.8539325842696629,
+            "ci_high": 0.9390427563914192
+          },
+          "complete_at_5": {
+            "estimate": 0.9176470588235294,
+            "ci_low": 0.8666666666666667,
+            "ci_high": 0.9659090909090909
+          },
+          "mrr_at_8": {
+            "estimate": 0.8732492997198881,
+            "ci_low": 0.8401162790697675,
+            "ci_high": 0.9117405702118244
+          }
+        },
+        "bge": {
+          "hit_at_1": {
+            "estimate": 0.8352941176470589,
+            "ci_low": 0.7654320987654321,
+            "ci_high": 0.8958333333333334
+          },
+          "hit_at_3": {
+            "estimate": 0.9647058823529412,
+            "ci_low": 0.9302325581395349,
+            "ci_high": 0.9892501715854496
+          },
+          "hit_at_5": {
+            "estimate": 0.9764705882352941,
+            "ci_low": 0.9431818181818182,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.6588235294117647,
+            "ci_low": 0.6024096385542169,
+            "ci_high": 0.7127659574468085
+          },
+          "complete_at_3": {
+            "estimate": 0.9294117647058824,
+            "ci_low": 0.8854166666666666,
+            "ci_high": 0.9753086419753086
+          },
+          "complete_at_5": {
+            "estimate": 0.9411764705882353,
+            "ci_low": 0.8953180574555405,
+            "ci_high": 0.9875
+          },
+          "mrr_at_8": {
+            "estimate": 0.8970588235294118,
+            "ci_low": 0.8627389705882352,
+            "ci_high": 0.9316521961184882
+          }
+        },
+        "bge_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.03529411764705881,
+            "ci_low": -0.051948051948051854,
+            "ci_high": 0.12766575952498757
+          },
+          "hit_at_3": {
+            "estimate": 0.01176470588235301,
+            "ci_low": -0.025649350649350654,
+            "ci_high": 0.048192771084337394
+          },
+          "hit_at_5": {
+            "estimate": 0.0117647058823529,
+            "ci_low": -0.025974025974025983,
+            "ci_high": 0.04819277108433728
+          },
+          "complete_at_1": {
+            "estimate": 0.02352941176470591,
+            "ci_low": -0.051965140123034846,
+            "ci_high": 0.10115232379979558
+          },
+          "complete_at_3": {
+            "estimate": 0.03529411764705881,
+            "ci_low": -0.012499999999999956,
+            "ci_high": 0.07694444444444438
+          },
+          "complete_at_5": {
+            "estimate": 0.02352941176470591,
+            "ci_low": -0.024390243902438935,
+            "ci_high": 0.06666666666666665
+          },
+          "mrr_at_8": {
+            "estimate": 0.023809523809523725,
+            "ci_low": -0.02489272981920048,
+            "ci_high": 0.0714351125065409
+          }
+        },
+        "bm25": {
+          "hit_at_1": {
+            "estimate": 0.7529411764705882,
+            "ci_low": 0.7058823529411765,
+            "ci_high": 0.8045977011494253
+          },
+          "hit_at_3": {
+            "estimate": 0.8823529411764706,
+            "ci_low": 0.8313253012048193,
+            "ci_high": 0.9285714285714286
+          },
+          "hit_at_5": {
+            "estimate": 0.9058823529411765,
+            "ci_low": 0.875,
+            "ci_high": 0.9390243902439024
+          },
+          "complete_at_1": {
+            "estimate": 0.5764705882352941,
+            "ci_low": 0.523795681063123,
+            "ci_high": 0.6296296296296297
+          },
+          "complete_at_3": {
+            "estimate": 0.8588235294117647,
+            "ci_low": 0.8045977011494253,
+            "ci_high": 0.9130434782608695
+          },
+          "complete_at_5": {
+            "estimate": 0.8941176470588236,
+            "ci_low": 0.8554177235256817,
+            "ci_high": 0.9325842696629213
+          },
+          "mrr_at_8": {
+            "estimate": 0.8203921568627451,
+            "ci_low": 0.7866666666666667,
+            "ci_high": 0.8511476370851371
+          }
+        },
+        "bm25_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.04705882352941182,
+            "ci_low": -0.11250000000000004,
+            "ci_high": 0.01098901098901095
+          },
+          "hit_at_3": {
+            "estimate": -0.07058823529411762,
+            "ci_low": -0.139240506329114,
+            "ci_high": -0.0116245656241647
+          },
+          "hit_at_5": {
+            "estimate": -0.05882352941176472,
+            "ci_low": -0.10256410256410264,
+            "ci_high": -0.021739130434782594
+          },
+          "complete_at_1": {
+            "estimate": -0.05882352941176472,
+            "ci_low": -0.12048192771084332,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": -0.03529411764705892,
+            "ci_low": -0.11629417094533369,
+            "ci_high": 0.03370786516853941
+          },
+          "complete_at_5": {
+            "estimate": -0.0235294117647058,
+            "ci_low": -0.08108108108108103,
+            "ci_high": 0.033333333333333326
+          },
+          "mrr_at_8": {
+            "estimate": -0.052857142857142936,
+            "ci_low": -0.09074542897327711,
+            "ci_high": -0.015663364182882465
+          }
+        },
+        "random": {
+          "hit_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "random_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.8,
+            "ci_low": -0.8625284090909091,
+            "ci_high": -0.7471264367816092
+          },
+          "hit_at_3": {
+            "estimate": -0.9529411764705882,
+            "ci_low": -0.9873417721518988,
+            "ci_high": -0.9213483146067416
+          },
+          "hit_at_5": {
+            "estimate": -0.9647058823529412,
+            "ci_low": -1.0,
+            "ci_high": -0.9333333333333333
+          },
+          "complete_at_1": {
+            "estimate": -0.6352941176470588,
+            "ci_low": -0.6823529411764706,
+            "ci_high": -0.5882352941176471
+          },
+          "complete_at_3": {
+            "estimate": -0.8941176470588236,
+            "ci_low": -0.9390427563914192,
+            "ci_high": -0.8539325842696629
+          },
+          "complete_at_5": {
+            "estimate": -0.9176470588235294,
+            "ci_low": -0.9659090909090909,
+            "ci_high": -0.8666666666666667
+          },
+          "mrr_at_8": {
+            "estimate": -0.8732492997198881,
+            "ci_low": -0.9117405702118245,
+            "ci_high": -0.8401162790697675
+          }
+        },
+        "random_expected_hit_at_3": 0.005444097611567389,
+        "random_expected_hit_at_5": 0.009069286882421434
+      },
+      "legacy": {
+        "questions": 30,
+        "dense": {
+          "hit_at_1": {
+            "estimate": 0.7666666666666667,
+            "ci_low": 0.6666666666666666,
+            "ci_high": 0.8666666666666667
+          },
+          "hit_at_3": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.7666666666666667,
+            "ci_low": 0.6666666666666666,
+            "ci_high": 0.8666666666666667
+          },
+          "complete_at_3": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.8325396825396825,
+            "ci_low": 0.7603174603174604,
+            "ci_high": 0.9055555555555556
+          }
+        },
+        "bge": {
+          "hit_at_1": {
+            "estimate": 0.6,
+            "ci_low": 0.4666666666666667,
+            "ci_high": 0.7333333333333333
+          },
+          "hit_at_3": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 0.9666666666666667
+          },
+          "hit_at_5": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8333333333333334,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.6,
+            "ci_low": 0.4666666666666667,
+            "ci_high": 0.7333333333333333
+          },
+          "complete_at_3": {
+            "estimate": 0.9,
+            "ci_low": 0.8,
+            "ci_high": 0.9666666666666667
+          },
+          "complete_at_5": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8333333333333334,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.7416666666666667,
+            "ci_low": 0.6722222222222223,
+            "ci_high": 0.8195138888888885
+          }
+        },
+        "bge_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.16666666666666674,
+            "ci_low": -0.2666666666666667,
+            "ci_high": -0.06666666666666665
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": -0.09999999999999998,
+            "ci_high": 0.09999999999999998
+          },
+          "hit_at_5": {
+            "estimate": 0.033333333333333326,
+            "ci_low": -0.06666666666666665,
+            "ci_high": 0.1333333333333333
+          },
+          "complete_at_1": {
+            "estimate": -0.16666666666666674,
+            "ci_low": -0.2666666666666667,
+            "ci_high": -0.06666666666666665
+          },
+          "complete_at_3": {
+            "estimate": 0.0,
+            "ci_low": -0.09999999999999998,
+            "ci_high": 0.09999999999999998
+          },
+          "complete_at_5": {
+            "estimate": 0.033333333333333326,
+            "ci_low": -0.06666666666666665,
+            "ci_high": 0.1333333333333333
+          },
+          "mrr_at_8": {
+            "estimate": -0.09087301587301577,
+            "ci_low": -0.17500000000000016,
+            "ci_high": -0.0039682539682538405
+          }
+        },
+        "bm25": {
+          "hit_at_1": {
+            "estimate": 0.5,
+            "ci_low": 0.36666666666666664,
+            "ci_high": 0.6333333333333333
+          },
+          "hit_at_3": {
+            "estimate": 0.7,
+            "ci_low": 0.6,
+            "ci_high": 0.8
+          },
+          "hit_at_5": {
+            "estimate": 0.7333333333333333,
+            "ci_low": 0.6666666666666666,
+            "ci_high": 0.8333333333333334
+          },
+          "complete_at_1": {
+            "estimate": 0.5,
+            "ci_low": 0.36666666666666664,
+            "ci_high": 0.6333333333333333
+          },
+          "complete_at_3": {
+            "estimate": 0.7,
+            "ci_low": 0.6,
+            "ci_high": 0.8
+          },
+          "complete_at_5": {
+            "estimate": 0.7333333333333333,
+            "ci_low": 0.6666666666666666,
+            "ci_high": 0.8333333333333334
+          },
+          "mrr_at_8": {
+            "estimate": 0.601111111111111,
+            "ci_low": 0.49666666666666676,
+            "ci_high": 0.6833333333333333
+          }
+        },
+        "bm25_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.2666666666666667,
+            "ci_low": -0.4666666666666666,
+            "ci_high": -0.09999999999999998
+          },
+          "hit_at_3": {
+            "estimate": -0.20000000000000007,
+            "ci_low": -0.33333333333333337,
+            "ci_high": -0.06666666666666665
+          },
+          "hit_at_5": {
+            "estimate": -0.16666666666666674,
+            "ci_low": -0.2666666666666667,
+            "ci_high": -0.06666666666666665
+          },
+          "complete_at_1": {
+            "estimate": -0.2666666666666667,
+            "ci_low": -0.4666666666666666,
+            "ci_high": -0.09999999999999998
+          },
+          "complete_at_3": {
+            "estimate": -0.20000000000000007,
+            "ci_low": -0.33333333333333337,
+            "ci_high": -0.06666666666666665
+          },
+          "complete_at_5": {
+            "estimate": -0.16666666666666674,
+            "ci_low": -0.2666666666666667,
+            "ci_high": -0.06666666666666665
+          },
+          "mrr_at_8": {
+            "estimate": -0.23142857142857143,
+            "ci_low": -0.3525595238095238,
+            "ci_high": -0.12142857142857133
+          }
+        },
+        "random": {
+          "hit_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "random_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.7666666666666667,
+            "ci_low": -0.8666666666666667,
+            "ci_high": -0.6666666666666666
+          },
+          "hit_at_3": {
+            "estimate": -0.9,
+            "ci_low": -1.0,
+            "ci_high": -0.8
+          },
+          "hit_at_5": {
+            "estimate": -0.9,
+            "ci_low": -1.0,
+            "ci_high": -0.8
+          },
+          "complete_at_1": {
+            "estimate": -0.7666666666666667,
+            "ci_low": -0.8666666666666667,
+            "ci_high": -0.6666666666666666
+          },
+          "complete_at_3": {
+            "estimate": -0.9,
+            "ci_low": -1.0,
+            "ci_high": -0.8
+          },
+          "complete_at_5": {
+            "estimate": -0.9,
+            "ci_low": -1.0,
+            "ci_high": -0.8
+          },
+          "mrr_at_8": {
+            "estimate": -0.8325396825396825,
+            "ci_low": -0.9055555555555556,
+            "ci_high": -0.7603174603174604
+          }
+        },
+        "random_expected_hit_at_3": 0.00462962962962965,
+        "random_expected_hit_at_5": 0.007716049382716084
+      },
+      "new": {
+        "questions": 55,
+        "dense": {
+          "hit_at_1": {
+            "estimate": 0.8181818181818182,
+            "ci_low": 0.7169811320754716,
+            "ci_high": 0.9230769230769231
+          },
+          "hit_at_3": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9433962264150944,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.5636363636363636,
+            "ci_low": 0.48385752688172046,
+            "ci_high": 0.6428968253968252
+          },
+          "complete_at_3": {
+            "estimate": 0.8909090909090909,
+            "ci_low": 0.8490566037735849,
+            "ci_high": 0.9411764705882353
+          },
+          "complete_at_5": {
+            "estimate": 0.9272727272727272,
+            "ci_low": 0.875,
+            "ci_high": 0.9807692307692307
+          },
+          "mrr_at_8": {
+            "estimate": 0.8954545454545455,
+            "ci_low": 0.8421052631578947,
+            "ci_high": 0.9537116858237549
+          }
+        },
+        "bge": {
+          "hit_at_1": {
+            "estimate": 0.9636363636363636,
+            "ci_low": 0.9107142857142857,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.6909090909090909,
+            "ci_low": 0.6545454545454545,
+            "ci_high": 0.7254901960784313
+          },
+          "complete_at_3": {
+            "estimate": 0.9454545454545454,
+            "ci_low": 0.896551724137931,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9454545454545454,
+            "ci_low": 0.896551724137931,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9553571428571429,
+            "ci_high": 1.0
+          }
+        },
+        "bge_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.1454545454545454,
+            "ci_low": 0.037735849056603765,
+            "ci_high": 0.2592777777777777
+          },
+          "hit_at_3": {
+            "estimate": 0.018181818181818188,
+            "ci_low": 0.0,
+            "ci_high": 0.05660377358490565
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.12727272727272732,
+            "ci_low": 0.03703703703703698,
+            "ci_high": 0.2241379310344827
+          },
+          "complete_at_3": {
+            "estimate": 0.054545454545454564,
+            "ci_low": 0.0,
+            "ci_high": 0.10344827586206895
+          },
+          "complete_at_5": {
+            "estimate": 0.018181818181818188,
+            "ci_low": 0.0,
+            "ci_high": 0.05769230769230771
+          },
+          "mrr_at_8": {
+            "estimate": 0.08636363636363631,
+            "ci_low": 0.02614379084967311,
+            "ci_high": 0.14655856595511765
+          }
+        },
+        "bm25": {
+          "hit_at_1": {
+            "estimate": 0.8909090909090909,
+            "ci_low": 0.8070175438596491,
+            "ci_high": 0.9791772959183672
+          },
+          "hit_at_3": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9423076923076923,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.6181818181818182,
+            "ci_low": 0.5471269296740996,
+            "ci_high": 0.6923076923076923
+          },
+          "complete_at_3": {
+            "estimate": 0.9454545454545454,
+            "ci_low": 0.8928571428571429,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9818181818181818,
+            "ci_low": 0.9464285714285714,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.9400000000000001,
+            "ci_low": 0.8949978813559323,
+            "ci_high": 0.9843212669683258
+          }
+        },
+        "bm25_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.07272727272727264,
+            "ci_low": -0.01819023569023568,
+            "ci_high": 0.16666666666666663
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": -0.054545454545454564,
+            "ci_high": 0.051724137931034475
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.054545454545454564,
+            "ci_low": -0.033912916423144354,
+            "ci_high": 0.15384615384615385
+          },
+          "complete_at_3": {
+            "estimate": 0.054545454545454564,
+            "ci_low": 0.0,
+            "ci_high": 0.10170356278104463
+          },
+          "complete_at_5": {
+            "estimate": 0.054545454545454564,
+            "ci_low": 0.0,
+            "ci_high": 0.10719155844155824
+          },
+          "mrr_at_8": {
+            "estimate": 0.044545454545454555,
+            "ci_low": -0.006725286774628828,
+            "ci_high": 0.09999999999999987
+          }
+        },
+        "random": {
+          "hit_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "random_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.8181818181818182,
+            "ci_low": -0.9230769230769231,
+            "ci_high": -0.7169811320754716
+          },
+          "hit_at_3": {
+            "estimate": -0.9818181818181818,
+            "ci_low": -1.0,
+            "ci_high": -0.9433962264150944
+          },
+          "hit_at_5": {
+            "estimate": -1.0,
+            "ci_low": -1.0,
+            "ci_high": -1.0
+          },
+          "complete_at_1": {
+            "estimate": -0.5636363636363636,
+            "ci_low": -0.6428968253968254,
+            "ci_high": -0.4838575268817205
+          },
+          "complete_at_3": {
+            "estimate": -0.8909090909090909,
+            "ci_low": -0.9411764705882353,
+            "ci_high": -0.8490566037735849
+          },
+          "complete_at_5": {
+            "estimate": -0.9272727272727272,
+            "ci_low": -0.9807692307692307,
+            "ci_high": -0.875
+          },
+          "mrr_at_8": {
+            "estimate": -0.8954545454545455,
+            "ci_low": -0.9537116858237549,
+            "ci_high": -0.8421052631578947
+          }
+        },
+        "random_expected_hit_at_3": 0.005888352874442519,
+        "random_expected_hit_at_5": 0.00980741642771526
+      },
+      "multi": {
+        "questions": 15,
+        "dense": {
+          "hit_at_1": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.6666666666666666,
+            "ci_low": 0.5,
+            "ci_high": 0.8571428571428571
+          },
+          "complete_at_5": {
+            "estimate": 0.7333333333333333,
+            "ci_low": 0.5555555555555556,
+            "ci_high": 0.9230769230769231
+          },
+          "mrr_at_8": {
+            "estimate": 0.9666666666666667,
+            "ci_low": 0.9,
+            "ci_high": 1.0
+          }
+        },
+        "bge": {
+          "hit_at_1": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.8,
+            "ci_low": 0.6470588235294118,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.8,
+            "ci_low": 0.6470588235294118,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          }
+        },
+        "bge_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.06666666666666665,
+            "ci_low": 0.0,
+            "ci_high": 0.19999999999999996
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.13333333333333341,
+            "ci_low": 0.0,
+            "ci_high": 0.33333333333333326
+          },
+          "complete_at_5": {
+            "estimate": 0.06666666666666676,
+            "ci_low": 0.0,
+            "ci_high": 0.23076923076923084
+          },
+          "mrr_at_8": {
+            "estimate": 0.033333333333333326,
+            "ci_low": 0.0,
+            "ci_high": 0.09999999999999998
+          }
+        },
+        "bm25": {
+          "hit_at_1": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_3": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "hit_at_5": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.8666666666666667,
+            "ci_low": 0.7058823529411765,
+            "ci_high": 1.0
+          },
+          "complete_at_5": {
+            "estimate": 0.9333333333333333,
+            "ci_low": 0.8,
+            "ci_high": 1.0
+          },
+          "mrr_at_8": {
+            "estimate": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0
+          }
+        },
+        "bm25_minus_dense": {
+          "hit_at_1": {
+            "estimate": 0.06666666666666665,
+            "ci_low": 0.0,
+            "ci_high": 0.19999999999999996
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.20000000000000007,
+            "ci_low": -0.0714285714285714,
+            "ci_high": 0.4375
+          },
+          "complete_at_5": {
+            "estimate": 0.20000000000000007,
+            "ci_low": 0.0,
+            "ci_high": 0.4
+          },
+          "mrr_at_8": {
+            "estimate": 0.033333333333333326,
+            "ci_low": 0.0,
+            "ci_high": 0.09999999999999998
+          }
+        },
+        "random": {
+          "hit_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "hit_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_5": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "mrr_at_8": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        },
+        "random_minus_dense": {
+          "hit_at_1": {
+            "estimate": -0.9333333333333333,
+            "ci_low": -1.0,
+            "ci_high": -0.8
+          },
+          "hit_at_3": {
+            "estimate": -1.0,
+            "ci_low": -1.0,
+            "ci_high": -1.0
+          },
+          "hit_at_5": {
+            "estimate": -1.0,
+            "ci_low": -1.0,
+            "ci_high": -1.0
+          },
+          "complete_at_1": {
+            "estimate": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "complete_at_3": {
+            "estimate": -0.6666666666666666,
+            "ci_low": -0.8571428571428571,
+            "ci_high": -0.5
+          },
+          "complete_at_5": {
+            "estimate": -0.7333333333333333,
+            "ci_low": -0.9230769230769231,
+            "ci_high": -0.5555555555555556
+          },
+          "mrr_at_8": {
+            "estimate": -0.9666666666666667,
+            "ci_low": -1.0,
+            "ci_high": -0.9
+          }
+        },
+        "random_expected_hit_at_3": 0.009244948193943503,
+        "random_expected_hit_at_5": 0.015384395214379731
+      }
+    },
+    "latency_ms": {
+      "dense": {
+        "p50": 16.0494,
+        "p95": 44.657379999999996
+      },
+      "bge": {
+        "p50": 1197.8182,
+        "p95": 1789.9216599999997
+      },
+      "bm25": {
+        "p50": 1.0691,
+        "p95": 2.4343999999999997
+      },
+      "random": {
+        "p50": 0.0304,
+        "p95": 0.13487999999999997
+      }
+    }
+  },
+  "original_run_file_sha256": "b2db1c9a1f81776d34173c7dd091112c233e191bbf2b2adfd5dd780c862469eb"
+}

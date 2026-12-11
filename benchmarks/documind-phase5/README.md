@@ -1,6 +1,6 @@
 # DocuMind AI
 
-The source snapshot contains the existing multi-document RAG application, FastAPI service, Streamlit front end and Docker configuration. The portfolio benchmark exercises the project's PDF parser, text splitter, embedding model, FAISS retrieval and cross-encoder reranker.
+This directory contains the benchmark and the source it uses to parse PDFs, split text, embed and search with FAISS, and rerank passages. The [application README](../../README.md) covers the FastAPI service, Streamlit front end and Docker setup.
 
 ## Measured evidence retrieval
 
@@ -32,6 +32,8 @@ The raw Llama score table is a judge diagnostic. Llama mislabeled every exact re
 
 Use the [frozen protocol](phase5/PROTOCOL.md), [new questions and absence annotations](phase5/questions-v2.json), [judge prompt](phase5/judge-prompt.txt), and [measured report with confidence intervals and provenance](artifacts/phase5-summary-2026-12-11.json). The staged runner uses locally cached, digest-checked MiniLM, BGE, Gemma 2 and Llama 3.2 weights. It preserves every answer and judgment with receipts under a new run directory.
 
+The [post-hoc follow-up](PHASE-5-FOLLOWUP.md) adds random and BM25 baselines, public PDF distractors, latency and index-size measurements, and deterministic answer-key checks.
+
 ```powershell
 $run = 'artifacts/phase5-run-new'
 foreach ($stage in @('retrieve', 'generate', 'review', 'judge', 'report')) {
@@ -50,7 +52,9 @@ python evaluate.py
 python evaluate.py --query "How long can a card alert stay in the review queue?"
 ```
 
-For the full API or UI, use the [upstream setup instructions](source/README.md). The local snapshot loads the bundled BGE model when available. Install the portfolio benchmark requirements alongside the application dependencies for the CPU ONNX path. Set `DOCUMIND_BGE_ONNX` to the absolute path of `model_int8.onnx` if the model lives outside this project. The full container can use the same setting with the model and tokenizer folder mounted into the container. Run `python fetch_bge.py` to restore the cache in a fresh checkout.
+For the full API or UI, use the [application setup instructions](../../README.md). Run `python fetch_bge.py` to restore the local CPU ONNX model cache. Set `DOCUMIND_BGE_ONNX` to the absolute path of `model_int8.onnx` if the model is cached elsewhere.
+
+The offline GitHub Actions job installs `requirements-ci.txt`, verifies the frozen inputs against the imported protocol commit and runs the benchmark unit tests. Full model evaluation uses the staged commands and local model artifacts above.
 
 ## Evidence
 

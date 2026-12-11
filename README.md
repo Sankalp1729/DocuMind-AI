@@ -19,6 +19,10 @@ DocuMind is designed as an **evaluated RAG system**, not only a PDF chatbot. Ret
 
 > **Important:** Benchmark percentages are intentionally not claimed here until they are measured on a fixed corpus and configuration. This keeps the project evidence-based rather than presenting synthetic numbers as production performance.
 
+## Phase 5 benchmark
+
+The [Phase 5 benchmark](benchmarks/documind-phase5/README.md) compares dense and BGE-reranked retrieval on the same authored PDF questions. It includes the frozen protocol, measured evaluation, and post-hoc BM25 and distractor comparisons. The [Phase 5 follow-up](benchmarks/documind-phase5/PHASE-5-FOLLOWUP.md) records the retrieval and generator trade-offs. The independent human ratings are pending.
+
 ## What It Ships
 
 - Premium Streamlit front end with a control-plane cockpit
