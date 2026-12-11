@@ -1,0 +1,66 @@
+{
+  "rules": "Use the first eight pages with at least 80 alphabetic characters from each public PDF. Preserve page numbers. Keep the original authored manuals and assess only annotated evidence from those manuals. Include only the 85 answerable authored questions in the distractor retrieval study.",
+  "seed": 572401,
+  "pages_per_distractor": 8,
+  "minimum_letters": 80,
+  "bm25": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "groups": [
+    {
+      "catalog": "https://www.fhwa.dot.gov/pavement/preservation/ppcl00.cfm",
+      "issuer": "FHWA",
+      "urls": [
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19028.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19029.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19030.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19031.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19032.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19034.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19035.pdf",
+        "https://www.fhwa.dot.gov/pavement/preservation/2019checklists/hif19036.pdf"
+      ]
+    },
+    {
+      "catalog": "https://www.energy.gov/cmei/ito/pump-systems",
+      "issuer": "DOE",
+      "urls": [
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/adjust_speed_pumping.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/pumping1_conduct.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/centrifug_pumps_control.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/control_valves_pumping_ts10.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/maintain_pumping_systemsts5.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/match_pumps_to_system.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/optimize_parallel_pumping.pdf",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/pump_selection.pdf"
+      ]
+    },
+    {
+      "catalog": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+      "issuer": "CFPB",
+      "urls": [
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_income_benefits_tool_2018-11_ADA.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_debt_log_tool_2018-11_ADA.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_debt_income_calc_tool_2018-11_ADA.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_auto_loans_tool_2018-11_ADA.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_request-credit-report_tool_2018-11.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_review-credit-report_tool.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_getting-good-credit_tool_2018-11.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_protecting_your_identity_handout_2018-11.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_how_to_handle_identity_theft_handout.pdf",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_spotting_red_flags_handout_2018-11.pdf"
+      ]
+    },
+    {
+      "catalog": "https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-resources",
+      "issuer": "NIST",
+      "urls": [
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
+        "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf"
+      ]
+    }
+  ]
+}
