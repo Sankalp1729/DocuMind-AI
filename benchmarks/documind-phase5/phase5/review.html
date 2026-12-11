@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocuMind blind review</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172824; background: #f5f7f5 }
+  body { margin: 0 }
+  main { max-width: 760px; margin: auto; padding: 24px 16px 60px }
+  header { border-bottom: 1px solid #b8c7c1; padding-bottom: 18px }
+  article { background: white; border: 1px solid #ccd7d0; padding: 18px; border-radius: 10px; margin: 22px 0 }
+  h1 { margin-bottom: 6px } h2 { font-size: 1.15rem; margin-top: 0 }
+  p, details { line-height: 1.55 }
+  details { margin: 14px 0; } summary { cursor: pointer; color: #165948 }
+  fieldset { margin: 16px 0 0; padding: 10px; border: 1px solid #ccd7d0; }
+  label { display: inline-block; padding: 6px 12px 6px 0; }
+  button { background: #165948; color: white; border: none; border-radius: 6px; padding: 9px 14px; cursor: pointer; }
+  button[disabled] { background: #75847e; cursor: default }
+  .actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap }
+</style>
+<main>
+  <header>
+    <h1>DocuMind blind review</h1>
+    <p>Read each answer and its cited passages. Mark <strong>Supported</strong> when its factual claims follow from the citations, even if the answer is partial. Mark <strong>Unsupported</strong> for an incorrect claim, missing citation, or off-topic answer. Mark <strong>Refusal</strong> only when it says “Insufficient evidence in the supplied documents.” with no citations.</p>
+    <div class="actions"><output id="progress" aria-live="polite"></output><button id="download" disabled>Download completed ratings</button></div>
+  </header>
+  <section id="items" aria-label="Review questions"></section>
+</main>
+<script id="sample-data" type="application/json">__REVIEW_DATA__</script>
+<script>
+  const sample = JSON.parse(document.getElementById("sample-data").textContent);
+  const storageKey = `documind-ratings-${sample.sample_sha256}`;
+  const labels = ["supported", "unsupported", "refusal"];
+  let ratings = {};
+  try { ratings = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
+
+  function el(tag, text) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  const download = document.getElementById("download");
+  function refresh() {
+    const finished = sample.items.filter(item => labels.includes(ratings[item.review_id])).length;
+    document.getElementById("progress").textContent = `${finished} of ${sample.items.length} rated`;
+    download.disabled = finished !== sample.items.length;
+    try { localStorage.setItem(storageKey, JSON.stringify(ratings)); } catch {}
+  }
+
+  for (const item of sample.items) {
+    const article = el("article");
+    article.append(el("h2", `${item.review_id}  ${item.question}`));
+    article.append(el("p", `Answer — ${item.answer.answer || "(empty response)"}`));
+    article.append(el("p", `Citations — ${item.answer.citations.join(", ") || "None"}`));
+    const evidence = el("details");
+    evidence.append(el("summary", "View supplied passages"));
+    for (const passage of item.passages) {
+      evidence.append(el("strong", `${passage.id}. ${passage.file}, page ${passage.page}`), el("p", passage.text));
+    }
+    const fields = el("fieldset");
+    fields.append(el("legend", "Your rating"));
+    for (const value of labels) {
+      const label = el("label");
+      const control = el("input");
+      control.type = "radio";
+      control.name = item.review_id;
+      control.value = value;
+      control.checked = ratings[item.review_id] === value;
+      control.addEventListener("change", () => { ratings[item.review_id] = value; refresh(); });
+      label.append(control, document.createTextNode(` ${value[0].toUpperCase() + value.slice(1)}`));
+      fields.append(label);
+    }
+    article.append(evidence, fields);
+    document.getElementById("items").append(article);
+  }
+
+  download.addEventListener("click", () => {
+    const output = {sample_sha256: sample.sample_sha256, reviewed_at_utc: new Date().toISOString(),
+      ratings: sample.items.map(item => ({ review_id: item.review_id, label: ratings[item.review_id] }))};
+    const blob = new Blob([JSON.stringify(output, null, 2)], {type: "application/json"});
+    const url = URL.createObjectURL(blob);
+    const link = el("a");
+    link.href = url;
+    link.download = "DocuMind-human-ratings.json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  refresh();
+</script>
+</html>
